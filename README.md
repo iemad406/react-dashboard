@@ -1,70 +1,106 @@
-# Getting Started with Create React App
+# Finora – Personal Finance Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Finora** is a React-based personal finance dashboard designed to help users monitor their income, track expenses, and understand their financial activity through interactive visualizations and financial statistics.
 
-## Available Scripts
+The project focuses on presenting financial data in a clean, organized, and intuitive interface, making it easier to explore spending patterns and gain insights into personal finances.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **Financial Overview** – View key financial indicators, including total income, total expenses, and balance.
+- **Transaction Management** – Browse and manage financial transactions.
+- **Financial Analytics** – Calculate useful statistics such as average transaction amount and spending insights.
+- **Expense Categories** – Organize transactions by categories to better understand spending distribution.
+- **Data Visualization** – Explore financial information through interactive charts.
+- **Responsive Interface** – A clean dashboard layout designed for usability across different screen sizes.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Technology | Purpose |
+|---|---|
+| React.js | Building the user interface |
+| JavaScript | Application logic and data processing |
+| Recharts | Financial data visualization |
+| Lucide React | Interface icons |
+| CSS | Styling and layout |
+| Create React App | Development environment and build tooling |
 
-### `npm test`
+## Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Follow these steps to run Finora locally.
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js
+- npm
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clone the repository:
 
-### `npm run eject`
+```bash
+git clone https://github.com/YOUR_USERNAME/finora.git
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Navigate to the project directory:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+cd finora
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Install dependencies:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm install
+```
 
-## Learn More
+4. Start the development server:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The application will be available at:
 
-### Code Splitting
+```text
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Sample Data
 
-### Analyzing the Bundle Size
+Finora currently uses sample transaction data to demonstrate its financial tracking and analytics features.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The sample data includes income and expense transactions with information such as:
 
-### Making a Progressive Web App
+- Transaction description
+- Amount
+- Transaction type
+- Category
+- Date
+- Payment method
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**Note:** The application does not currently connect to real bank accounts or financial institutions.
 
-### Advanced Configuration
+## Future Improvements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Potential enhancements for future versions include:
 
-### Deployment
+- Transaction search and filtering.
+- Date-range filtering and monthly comparisons.
+- Custom transaction creation and editing.
+- Persistent data storage.
+- Budget planning and spending limits.
+- Exporting financial reports.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Learning Objectives
 
-### `npm run build` fails to minify
+This project provided practical experience with:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Building reusable React components.
+- Organizing application logic and utility functions.
+- Processing and analyzing financial transaction data.
+- Creating interactive data visualizations.
+- Designing a structured dashboard interface.
+
+## License
+
+This project is available for educational and portfolio purposes. A license can be added if you intend to define specific usage and distribution permissions.
